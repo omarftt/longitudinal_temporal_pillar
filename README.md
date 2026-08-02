@@ -99,7 +99,7 @@ python scripts/aggregate.py --dir results/clinical
   normalized-index]`.
 - **Metrics** are the mean ± std over multiple random seeds on the untouched test split.
 
-## Citation
+<!-- ## Citation
 
 ```bibtex
 @inproceedings{titocruz2026longitudinal,
@@ -108,7 +108,7 @@ python scripts/aggregate.py --dir results/clinical
   booktitle = {Applications of Medical AI (AMAI) Workshop, MICCAI},
   year      = {2026},
 }
-```
+``` -->
 
 ## License
 
