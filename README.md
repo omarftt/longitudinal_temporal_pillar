@@ -25,8 +25,8 @@ AUROC of **73.6%**.
 ## Installation
 
 ```bash
-git clone <this-repo> && cd longitudinal_temporal_pillar
-pip install -e .              # Python 3.10 / 3.11, CUDA GPU recommended for extraction
+git clone https://github.com/omarftt/longitudinal_temporal_pillar.git && cd longitudinal_temporal_pillar
+pip install -e . 
 ```
 
 Pillar-0 weights are gated: request access to `YalaLab/Pillar0-BreastMRI` on Hugging Face and run
@@ -40,7 +40,6 @@ see [`data/README.md`](data/README.md) for links and the expected folder layout.
 
 ## Usage
 
-Run the stages in order (each script has `--help` for all options).
 
 **1 — Metadata and splits (optional; already committed)**
 
