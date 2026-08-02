@@ -86,14 +86,6 @@ python scripts/aggregate.py --dir results/exp_2d
 python scripts/aggregate.py --dir results/clinical
 ```
 
-## Method notes
-
-- **Clinical vector (17-D):** four binary indicators (HR, HER2, MammaPrint, menopausal), age/100, and
-  twelve treatment-drug indicators (`src/data.py:build_tabular_full`, `src/tabular.py`).
-- **Elapsed-time positional encoding** uses real days since T0 (`days_T*`, from
-  `add_elapsed_days.py`): each timepoint token is offset by `[clip(days/180), log1p(days)/6,
-  normalized-index]`.
-- **Metrics** are the mean ± std over multiple random seeds on the untouched test split.
 
 <!-- ## Citation
 
