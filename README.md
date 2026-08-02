@@ -1,13 +1,9 @@
 # Longitudinal 3D Foundation Modeling for Neoadjuvant Breast Cancer Response Prediction from Serial DCE-MRI
 
-Official code for the paper *"Longitudinal 3D Foundation Modeling for Neoadjuvant Breast Cancer
-Response Prediction from Serial DCE-MRI"* (AMAI 2026, MICCAI workshop).
+Code for the paper *"Longitudinal 3D Foundation Modeling for Neoadjuvant Breast Cancer Response Prediction from Serial DCE-MRI"* (AMAI 2026, MICCAI workshop).
 
-We pair a **frozen Pillar-0** 3D medical-imaging foundation encoder with a trainable **Temporal
-Dynamics Network (TDN)** to predict pathologic complete response (pCR) from serial DCE-MRI acquired at
-four clinical timepoints (pre-treatment → pre-surgery). On the combined I-SPY2 / ACRIN-6698 cohort
-(982 patients, predefined 784 / 99 / 99 split), the full longitudinal multimodal model reaches a test
-AUROC of **73.6%**.
+We pair a frozen Pillar-0 3D medical-imaging foundation encoder with a trainable Temporal Dynamics Network (TDN) to predict pathologic complete response (pCR) from serial DCE-MRI acquired at
+four clinical timepoints.
 
 ![method](assets/method.png)
 

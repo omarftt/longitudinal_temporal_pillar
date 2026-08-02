@@ -1,13 +1,3 @@
-"""Add elapsed-days columns (days_T0..days_T3) to the longitudinal CSV, from the TCIA image
-manifests. Study ID = '{numid}_T{t}', Study Date is per-patient date-shifted but the WITHIN-
-patient intervals are preserved, so days_T{t} = (StudyDate[T{t}] - StudyDate[T0]).days is the
-real elapsed time. These columns feed the elapsed-time positional encoding in the TDN.
-
-  python scripts/add_elapsed_days.py \
-      --csv .../BreastDCEDL_ISPY2_metadata_longitudinal.csv \
-      --manifests .../ISPY2-719-Image-manifest.xlsx .../ACRIN-6698-Image-manifest.xlsx \
-      --out .../BreastDCEDL_ISPY2_metadata_longitudinal.csv
-"""
 import argparse
 import re
 

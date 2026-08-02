@@ -1,11 +1,3 @@
-"""Train the 2D ViT-MAE baseline on the training split, then freeze it and extract a per-visit
-768-D embedding for every (patient, timepoint). These embeddings are the 2D-imaging input to
-`run_experiments.py`.
-
-  python scripts/extract_vit2d.py --zip data/BreastDCEDL_ISPY2.zip \
-      --csv data/metadata_enriched.csv --splits-dir data/splits \
-      --out-emb data/emb_vit2d --seed 42
-"""
 import argparse
 import os
 import sys

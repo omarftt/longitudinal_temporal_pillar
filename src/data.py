@@ -1,8 +1,3 @@
-"""Inputs for the experiments: per-(patient, timepoint) foundation embeddings and the enriched
-clinical/treatment CSV, assembled into train/val/test splits for `run_experiments.py`. Embeddings
-are read (and L2-normalized) from a directory or a `.zip`; the clinical vector and the per-timepoint
-availability mask are built from the metadata.
-"""
 import io
 import os
 import re

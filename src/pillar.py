@@ -1,10 +1,3 @@
-"""Frozen Pillar-0 3D encoder.
-
-Builds the multi-channel DCE-MRI volume expected by `YalaLab/Pillar0-BreastMRI` from the BreastDCEDL
-NIfTI files and extracts one 1152-D global embedding per (patient, timepoint). Each volume has three
-channels (pre-contrast, early post-contrast, late post-contrast) resampled to 1 mm isotropic and
-center-cropped or padded to [3, 384, 384, 192] for the Pillar-0 encoder.
-"""
 import glob
 import gzip
 import os

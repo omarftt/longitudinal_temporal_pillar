@@ -1,21 +1,3 @@
-"""Train the fusion model and write per-seed test predictions.
-
-Takes one encoder's per-timepoint embeddings (the 2D ViT baseline or the frozen 3D Pillar-0) and
-trains four cells:
-
-  @T0            : T0Head on the baseline embedding
-  @T0+tab        : T0Head on the baseline embedding + clinical
-  +temporal      : TDN on the embedding sequence
-  +tab+temporal  : TDN on the embedding sequence + clinical (with the clinical prior)
-
-The clinical vector is the enriched-CSV tabular; the +tab+temporal cell's residual prior is a logistic
-regression on the clinical features. Metrics (AUROC/Sens/Spec/Prec/NPV/BACC/PRAUC) are saved per seed;
-aggregate them across seeds with `aggregate.py`.
-
-Example:
-  python scripts/run_experiments.py --global-dir data/emb_global \
-      --metadata-csv data/metadata_enriched.csv --splits-dir data/splits --seed 42
-"""
 import argparse
 import copy
 import os

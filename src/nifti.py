@@ -1,9 +1,3 @@
-"""Read NIfTI acquisitions from the BreastDCEDL_ISPY2 archive directly (no unzip).
-
-Expected layout:
-  BreastDCEDL_ISPY2/{pid}/dce/T{t}/{pid}_spy2_vis{t}_dce_aqc_{N}.nii.gz
-The three RGB acquisitions use indices [0, 2, min(last, 6)] = pre / early-post / late-post.
-"""
 import gzip
 import re
 import zipfile

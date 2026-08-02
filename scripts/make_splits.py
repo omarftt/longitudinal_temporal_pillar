@@ -1,11 +1,3 @@
-"""Build train/val/test id files from the BreastDCEDL predefined `test` column.
-
-The BreastDCEDL_ISPY2 metadata ships a fixed, pCR-stratified split in the `test`
-column: 0 = train, 1 = val, 2 = test (784 / 99 / 99, ~32% pCR each), reused unchanged.
-
-Writes string patient ids (e.g. ISPY2-493775) -- one per line -- to
-{out}/{train,val,test}_ids.txt.
-"""
 import argparse
 import os
 

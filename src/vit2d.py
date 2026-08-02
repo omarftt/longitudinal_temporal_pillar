@@ -1,10 +1,3 @@
-"""2D ViT-MAE baseline encoder: build tumor-centered DCE-MRI slices, train the classifier on the
-baseline (T0) visit, then freeze it to extract a per-(patient, visit) 768-D embedding.
-
-For each visit the baseline tumor-center slice (from the metadata bounding box) +/-2 is taken as a
-3-channel image from acquisitions [0, 2, min(last, 6)] with per-channel min-max scaling, cropped
-around the ROI center, resized to 224, and ImageNet-normalized; the backbone is `facebook/vit-mae-base`.
-"""
 import os
 
 import numpy as np

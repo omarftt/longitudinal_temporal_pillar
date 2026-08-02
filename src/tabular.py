@@ -1,9 +1,3 @@
-"""Shared (torch-free) tabular schema: the 12 binary drug features derived from `Arm`.
-
-scripts/build_metadata.py writes these columns into the enriched CSV; src/data.py reads
-them back. Both use the definitions here so the schema stays consistent.
-"""
-
 # 12 drugs = the union of every token across the 13 I-SPY2 arms (Arm split on " + ").
 DRUGS = [
     "Paclitaxel", "ABT 888", "Carboplatin", "AMG 386", "Trastuzumab", "Ganetespib",

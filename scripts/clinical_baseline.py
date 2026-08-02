@@ -1,13 +1,3 @@
-"""Tabular-only baseline (no imaging, no temporal): logistic regression on the 17-D clinical /
-treatment vector. Sets the pCR floor that any imaging model must beat.
-
-Features = build_tabular_full (HR, HER2, age, menopause, MP, 12 treatment-drug binaries). Fit on
-train, report on the untouched test, over seeds -> mean +/- std for the 8 metrics. Writes per-seed
-npz so scripts/aggregate.py works on it too.
-
-  python scripts/clinical_baseline.py --metadata-csv data/metadata_enriched.csv \
-      --splits-dir data/splits --output-dir results/clinical
-"""
 import argparse
 import os
 import sys

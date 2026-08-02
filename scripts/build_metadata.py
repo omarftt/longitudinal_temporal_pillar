@@ -1,19 +1,3 @@
-"""Build the enriched metadata CSV that the rest of the pipeline reads.
-
-The BreastDCEDL longitudinal CSV has HR, HER2, age, menopause, pCR, per-timepoint tumor
-bbox / phase indices, and the predefined `test` split, but not treatment arm or MammaPrint.
-Those live in ISPY2-metadata.xlsx keyed by numeric Patient_ID, which covers both ISPY2 and
-ACRIN patients. This merges `Arm` + `MP` onto the CSV by numeric id and writes
-`..._enriched.csv`.
-
-The tumor-volume (`tum_vol_T*`) columns are dropped: the clinical vector is segmentation-free
-(17-D, no volume feature). The tumor bounding-box columns are kept only so the 2D ViT baseline
-can crop tumor-centered slices; the 3D Pillar / TDN path never reads them.
-
-  python scripts/build_metadata.py \
-      --csv .../BreastDCEDL_ISPY2_metadata_longitudinal.csv \
-      --ispy2-xlsx .../ISPY2-metadata.xlsx --out .../metadata_enriched.csv
-"""
 import argparse
 import os
 import re

@@ -1,12 +1,3 @@
-"""Extract frozen Pillar-0 global embeddings for every (patient, timepoint) in the cohort.
-
-Reads the BreastDCEDL NIfTI images (a directory or a `.zip`) and the enriched metadata (for the DCE
-phase columns), and writes one 1152-D embedding per timepoint to `<out>/{pid}/{pid}_T{t}.pt`. These
-embeddings are the 3D-imaging input to the experiments (`run_experiments.py`). Skip-on-exists.
-
-  python scripts/extract_pillar.py --nifti data/BreastDCEDL_ISPY2 \
-      --metadata-csv data/metadata_enriched.csv --splits-dir data/splits --out data/emb_global
-"""
 import argparse
 import os
 import sys

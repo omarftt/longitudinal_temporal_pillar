@@ -1,11 +1,3 @@
-"""Aggregate per-seed predictions written by run_experiments.py.
-
-Reads <dir>/preds_seed*.npz (keys '<config>::<split>_<y|prob>'), recomputes the 8 test
-metrics per config per seed, and prints mean +/- std across seeds (the numbers to report),
-plus the mean test-AUROC delta vs the first config.
-
-  python scripts/aggregate.py --dir results/experiments
-"""
 import argparse
 import glob
 import os
